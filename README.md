@@ -1,93 +1,155 @@
-<!-- ===================== CABECERA ===================== -->
+<!-- ============================================================
+     README DE PERFIL · Jeferson Dominguez
+     ============================================================ -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jeferson%20Dominguez&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Jeferson%20Dominguez&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Ingeniero%20de%20Sistemas&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Banner"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3FBFEF&center=true&vCenter=true&width=600&lines=%F0%9F%92%BB+Desarrollador+Full+Stack;%F0%9F%9A%80+Apasionado+por+la+Tecnolog%C3%ADa;%F0%9F%8C%9F+Creando+Soluciones+Innovadoras;%F0%9F%93%9A+Siempre+Aprendiendo;%F0%9F%8E%A8+C%C3%B3digo+Limpio+y+Elegante" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3FBFEF&center=true&vCenter=true&width=640&height=45&lines=%F0%9F%92%BB+Desarrollador+Full+Stack;%F0%9F%9A%80+Apasionado+por+la+Tecnolog%C3%ADa;%F0%9F%8C%9F+Creando+Soluciones+Innovadoras;%F0%9F%93%9A+Siempre+Aprendiendo;%F0%9F%8E%A8+C%C3%B3digo+Limpio+y+Elegante" alt="Typing SVG" />
 </a>
+
+<br>
+
+<img src="https://img.shields.io/badge/%F0%9F%94%8D_Open_to_work-Junior_Developer-2ea44f?style=for-the-badge" alt="Open to work"/>
+<img src="https://img.shields.io/badge/%F0%9F%93%8D-Lima,_Per%C3%BA_%F0%9F%87%B5%F0%9F%87%AA-d62828?style=for-the-badge" alt="Lima, Perú"/>
 
 <br><br>
 
 <a href="https://www.linkedin.com/in/jeferson-dominguez-flores-303151287" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<!-- Descomenta y completa los que vayas a usar:
+<a href="mailto:jeffersondominguez082@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+<!-- Descomenta los que uses:
 <a href="https://hashnode.com/@TU_USUARIO" target="_blank">
   <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/>
 </a>
 <a href="https://www.buymeacoffee.com/TU_USUARIO" target="_blank">
   <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"/>
 </a>
-<a href="mailto:tu-email@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
 -->
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=JefersonDominguez&color=blueviolet&style=for-the-badge&label=VISITANTES" alt="Visitas al perfil"/>
-<img src="https://img.shields.io/github/followers/JefersonDominguez?style=for-the-badge&color=blue&labelColor=1a1a1a" alt="Seguidores"/>
+<img src="https://komarev.com/ghpvc/?username=JefersonDominguez&color=blueviolet&style=for-the-badge&label=VISITANTES" alt="Visitas"/>
+<img src="https://img.shields.io/github/followers/JefersonDominguez?style=for-the-badge&color=blue&labelColor=1a1a1a&logo=github" alt="Seguidores"/>
+<img src="https://img.shields.io/github/stars/JefersonDominguez?style=for-the-badge&color=yellow&labelColor=1a1a1a&logo=github" alt="Estrellas"/>
 
 </div>
 
 <br>
 
-<!-- ===================== SOBRE MÍ ===================== -->
-## 🤵 Sobre mí
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="separador"/>
 
-- 💼 Actualmente trabajo en **desarrollo web**.
-- 🛠️ Conocimientos en `HTML`, `JavaScript`, `MySQL`, `PHP`, `React`, `Bootstrap`, `Tailwind CSS`, `Java` y `Node.js`.
-- 🌱 Actualmente estoy aprendiendo `Express`, `Prisma` y `Laravel`.
-- 💬 Hablemos sobre tecnología, programación y desarrollo.
-- ⚡ **Dato curioso:** construí mi primera página web con HTML puro a los 16 años. Hoy me apasiona desarrollar aplicaciones con React y Node.js.
+## 👋 &nbsp;Sobre mí
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+> *"Código limpio, soluciones reales."*
+
+- 🎓 Ingeniero de **Sistemas e Informática**
+- 💼 Trabajo en **desarrollo web**, construyendo aplicaciones de principio a fin
+- 🌱 Aprendiendo **Express**, **Prisma** y **Laravel**
+- 💬 Hablemos de tecnología, programación y desarrollo
+- ⚡ Mi primera página web la hice en **HTML puro a los 16 años**. Hoy me apasiona crear apps con **React** y **Node.js**
+
+</td>
+<td width="38%" align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/Frontend-React_·_Tailwind-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="Frontend"/>
+<br><br>
+<img src="https://img.shields.io/badge/Backend-Node.js_·_PHP-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Backend"/>
+<br><br>
+<img src="https://img.shields.io/badge/Datos-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Datos"/>
+<br><br>
+<img src="https://img.shields.io/badge/Aprendiendo-Laravel_·_Prisma-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Aprendiendo"/>
+
+</td>
+</tr>
+</table>
 
 <br>
 
-<!-- ===================== STACK ===================== -->
-## 🧰 Stack tecnológico
+## 🧰 &nbsp;Stack tecnológico
 
 <div align="center">
 
-**Lenguajes y frontend**
+**🎨 Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,php,java,python,c,cpp&perline=11" alt="Lenguajes y frontend"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&perline=6" alt="Frontend"/>
 
-**Backend, bases de datos y herramientas**
+**⚙️ Backend y lenguajes**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,spring,mysql,prisma,docker,kubernetes,git,github,maven,azure,heroku,android,opencv&perline=15" alt="Backend y herramientas"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,java,spring,python,c,cpp&perline=9" alt="Backend"/>
+
+**🗄️ Datos y herramientas**
+
+<img src="https://skillicons.dev/icons?i=mysql,prisma,git,github,docker,kubernetes,azure,heroku,maven,android,opencv&perline=11" alt="Herramientas"/>
 
 </div>
 
 <br>
 
-<!-- ===================== ESTADÍSTICAS ===================== -->
-## 📊 Estadísticas de GitHub
+## 🌱 &nbsp;En lo que estoy trabajando
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=JefersonDominguez&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=es" alt="Estadísticas de GitHub"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JefersonDominguez&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más usados"/>
+<img src="https://img.shields.io/badge/Express-Aprendiendo-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/Prisma-Aprendiendo-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
+<img src="https://img.shields.io/badge/Laravel-Aprendiendo-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
+
+</div>
 
 <br>
+
+## 📊 &nbsp;Estadísticas de GitHub
+
+<div align="center">
+
+<img height="180" src="profile/stats.svg" alt="Estadísticas de GitHub"/>
+<img height="180" src="profile/top-langs.svg" alt="Lenguajes más usados"/>
+
+<br><br>
 
 <img src="https://streak-stats.demolab.com/?user=JefersonDominguez&theme=tokyonight&hide_border=true" alt="Racha de contribuciones"/>
 
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=JefersonDominguez&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trofeos"/>
-
 </div>
 
+<!-- SERPIENTE (activa esta sección cuando tu workflow snake.yml esté en .github/workflows/ y haya generado la rama "output"):
+
 <br>
 
-<!-- ===================== CIERRE ===================== -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/JefersonDominguez/JefersonDominguez/output/github-snake-dark.svg" alt="Snake"/>
+</div>
+-->
+
+<br>
+
+## 🤝 &nbsp;Conectemos
+
 <div align="center">
 
-### 😜 Un chiste para ti
+¿Tienes un proyecto, una oportunidad o solo quieres charlar de código?
+
+<a href="https://www.linkedin.com/in/jeferson-dominguez-flores-303151287" target="_blank">
+  <img src="https://img.shields.io/badge/Escr%C3%ADbeme_por_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:jeffersondominguez082@gmail.com">
+  <img src="https://img.shields.io/badge/Env%C3%ADame_un_correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/>
+</a>
+
+<br><br>
 
 <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Chiste"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="footer"/>
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
